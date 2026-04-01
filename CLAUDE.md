@@ -111,6 +111,7 @@ ZeroTrustAgent/
 │   │   ├── crewai_adapter.py   # CrewAI integration
 │   │   ├── autogen_adapter.py  # AutoGen/pyautogen integration
 │   │   └── openai_agent_adapter.py  # OpenAI Agents SDK integration
+│   ├── together_config.py      # TogetherLLMConfig — Pydantic model for Together.ai LLM settings
 │   ├── tools/
 │   │   └── search_tool.py      # SecureSearchTool (DuckDuckGo via LangChain)
 │   ├── utils/
@@ -285,7 +286,7 @@ policies:
 
 **`.env`** (copy from `.env.example`) — Required environment variables:
 ```
-TOGETHER_API_KEY          # LLM provider (Together.ai)
+TOGETHERAI_API_KEY        # LLM provider (Together.ai) — used by TogetherLLMConfig
 OPENAI_API_KEY            # OpenAI API (langgraph_example.py, autogen)
 ZTA_GOOGLE_CLIENT_ID      # Google OAuth
 ZTA_GOOGLE_CLIENT_SECRET
