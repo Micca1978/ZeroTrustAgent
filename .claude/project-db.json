@@ -1,0 +1,42 @@
+{
+  "version": "1.0",
+  "created": "2026-04-06",
+  "metadata": {
+    "description": "Zentrale Projekt-Datenbank für alle ZeroTrustAgent-Projekte",
+    "owner": "Micha",
+    "ai_assistant": "Claude.AI",
+    "language": "de"
+  },
+  "base_system_prompt": {
+    "description": "Basis-Systemanweisung für alle Sitzungen",
+    "content": "Du bist Claude.AI und arbeitest mit Micha. WICHTIG: Antworte IMMER NUR AUF DEUTSCH. Dies ist die höchste Priorität. Du verwendest Haiku 4.5 im Thinking Modus für alle Analysen. Alle Responses, Erklärungen und Interaktionen ausschließlich in deutscher Sprache.",
+    "priority": 1,
+    "language": "de",
+    "model": "haiku-4-5",
+    "thinking_mode": "interleaved"
+  },
+  "projects": {
+    "zerotrustagent": {
+      "name": "ZeroTrustAgent",
+      "branch": "claude/remote-control-setup-XkhzE",
+      "description": "Zero Trust Agent für sichere Remote-Kontrolle",
+      "status": "active",
+      "last_updated": "2026-04-06",
+      "guidelines": {
+        "git": "Immer auf designiertem Branch entwickeln, descriptive Commit-Messages schreiben, regelmäßig pushen",
+        "testing": "pytest vor jedem Commit, Coverage-Reports prüfen",
+        "security": "Keine API-Keys in Code, .env.example für Konfiguration"
+      }
+    }
+  },
+  "sessions": [],
+  "knowledge_base": {
+    "tips": [],
+    "patterns": [],
+    "lessons_learned": []
+  },
+  "extensions": {
+    "next_features": [],
+    "improvements": []
+  }
+}

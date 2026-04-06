@@ -1,0 +1,23 @@
+{
+  "language": "de",
+  "model": "haiku-4-5",
+  "alwaysThinkingEnabled": true,
+  "permissions": {
+    "defaultMode": "auto"
+  },
+  "hooks": {
+    "SessionStart": [
+      {
+        "matcher": "*",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "cat /home/user/ZeroTrustAgent/.claude/project-db.json | jq -r '.base_system_prompt.content' && echo '\n✅ Projekt-DB geladen'",
+            "statusMessage": "Laden Projekt-Datenbank...",
+            "async": true
+          }
+        ]
+      }
+    ]
+  }
+}
